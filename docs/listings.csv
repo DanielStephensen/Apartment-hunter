@@ -1,4 +1,5 @@
 id,scraped_date,name,url,price,rooms,area_m2,address,postal_code,city,site,delevenlig
+d1b6cd567afcbb13,2026-12-23,"Sankt Hans Torv 32, 4. tv, 2200 København N",https://kereby.dk/bolig/sankt-hans-torv-32-4-tv-2200-kobenhavn-n/,26253,5.0,160,"Sankt Hans Torv 32, 4. tv, 2200 København N",2200,København N,kereby,ja
 7eba2c9632acaf02,2026-12-16,Prags Boulevard 49C,https://propstep.com/da-DK/bolig/6b20f51107d7cbe4f26b1619-prags-boulevard-49c,,7.0,187,,2300,København S Prags Boulevard 49,propstep,ukendt
 b662f9d6d119278a,2026-12-11,"Jagtvej 183, 4. tv, 2100 København Ø",https://kereby.dk/bolig/jagtvej-183-4-tv-2100-kobenhavn/,26428,5.0,160,"Jagtvej 183, 4. tv, 2100 København Ø",2100,København Ø,kereby,ukendt
 fce1b976e3e5ad92,2026-12-08,Faste Batteri Vej 94 2300 København S,https://www.heimstaden.dk/lejebolig/faste-batteri-vej-94-2300-koebenhavn-s/,30000,6.0,181,Faste Batteri Vej 94 2300 København S,2300,København S,heimstaden,ukendt
